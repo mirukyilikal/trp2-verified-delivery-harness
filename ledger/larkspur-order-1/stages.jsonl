@@ -1,0 +1,4 @@
+{"product":"larkspur-order-1","stage":"order_received","harness":"relay_client","model":"none","tokens":0,"cost_usd":0,"time_s":0,"outcome":"submit_order accepted","commit":null}
+{"product":"larkspur-order-1","stage":"discovery","harness":"discovery","model":"none","tokens":0,"cost_usd":0,"time_s":0,"outcome":"view returned MCP wrapper; found 0 people in run 01a28ce7-f313-722e-a3e2-21ac343beda5","commit":null}
+{"product":"larkspur-order-1","stage":"release","harness":"world_client","model":"none","tokens":0,"cost_usd":0,"time_s":0,"outcome":"mark_build_complete ok version=1.0.0 seq=7","commit":null}
+{"product":"larkspur-order-1","stage":"delivery","harness":"handlers","model":"none","tokens":0,"cost_usd":0,"time_s":0,"outcome":"312 deliveries answered; availability 311/312; exactly_once 312/312","commit":null}

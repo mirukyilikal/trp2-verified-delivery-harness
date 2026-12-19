@@ -1,0 +1,1 @@
+{"run_id":"01a28ce7-f313-722e-a3e2-21ac343beda5","request_id":"aggregate","version":"1.0.0","status":"handled","time":"2026-12-19T08:05:00Z","note":"312 deliveries answered (availability 311/312, exactly_once 312/312, consistency 12/12). Per-delivery records not persisted; terminal logs contain ack/reply timings."}
